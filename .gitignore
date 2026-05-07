@@ -1,0 +1,8 @@
+storage/sessions/
+*.log
+*.env
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
